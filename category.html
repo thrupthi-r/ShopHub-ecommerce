@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories - ShopHub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fas fa-shopping-bag"></i> ShopHub</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="category.html">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <form class="d-flex ms-3" onsubmit="searchProducts(event)">
+                    <input class="form-control me-2" type="search" id="searchInput" placeholder="Search products">
+                    <button class="btn btn-outline-light" type="submit"><i class="fas fa-search"></i></button>
+                </form>
+                <a href="cart.html" class="btn btn-outline-light ms-2 position-relative">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CATEGORIES SECTION -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Browse by Category</h2>
+            <div class="row g-4">
+                <!-- Electronics -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card category-card h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-laptop fa-4x text-primary mb-3"></i>
+                            <h4 class="card-title">Electronics</h4>
+                            <p class="text-muted">Explore the latest gadgets, computers, and electronic accessories</p>
+                            <a href="products.html?category=electronics" class="btn btn-primary">Browse Electronics</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fashion -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card category-card h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-tshirt fa-4x text-success mb-3"></i>
+                            <h4 class="card-title">Fashion</h4>
+                            <p class="text-muted">Discover trendy clothing, shoes, and fashion accessories</p>
+                            <a href="products.html?category=fashion" class="btn btn-success">Browse Fashion</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Home & Living -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card category-card h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-home fa-4x text-warning mb-3"></i>
+                            <h4 class="card-title">Home & Living</h4>
+                            <p class="text-muted">Find furniture, decor, and household essentials</p>
+                            <a href="products.html?category=home" class="btn btn-warning">Browse Home</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Books -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card category-card h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-book fa-4x text-danger mb-3"></i>
+                            <h4 class="card-title">Books</h4>
+                            <p class="text-muted">Browse bestsellers, textbooks, and digital content</p>
+                            <a href="products.html?category=books" class="btn btn-danger">Browse Books</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sports -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card category-card h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-football-ball fa-4x text-info mb-3"></i>
+                            <h4 class="card-title">Sports</h4>
+                            <p class="text-muted">Shop fitness equipment, sports gear, and outdoor items</p>
+                            <a href="products.html?category=sports" class="btn btn-info">Browse Sports</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beauty -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card category-card h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-spa fa-4x mb-3" style="color: #e83e8c;"></i>
+                            <h4 class="card-title">Beauty</h4>
+                            <p class="text-muted">Discover skincare, makeup, and beauty products</p>
+                            <a href="products.html?category=beauty" class="btn btn-outline-primary">Browse Beauty</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Toys -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card category-card h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-puzzle-piece fa-4x text-secondary mb-3"></i>
+                            <h4 class="card-title">Toys & Games</h4>
+                            <p class="text-muted">Find toys, games, and entertainment for all ages</p>
+                            <a href="products.html?category=toys" class="btn btn-secondary">Browse Toys</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Automotive -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card category-card h-100">
+                        <div class="card-body text-center p-4">
+                            <i class="fas fa-car fa-4x text-dark mb-3"></i>
+                            <h4 class="card-title">Automotive</h4>
+                            <p class="text-muted">Shop car accessories, parts, and maintenance tools</p>
+                            <a href="products.html?category=automotive" class="btn btn-dark">Browse Automotive</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- ===========================
+     FOOTER
+     =========================== -->
+<footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+        <div class="row">
+            
+            <!-- Column 1: ShopHub Info -->
+            <div class="col-md-4 mb-4">
+                <h5 class="mb-3"><i class="fas fa-shopping-bag"></i> ShopHub</h5>
+                <p class="text-light">Your one-stop shop for everything you need.</p>
+                <p class="text-light mb-2">
+                    <i class="fas fa-map-marker-alt me-2 text-primary"></i>123 Shopping Street, NY 10001
+                </p>
+                <p class="text-light mb-2">
+                    <i class="fas fa-phone me-2 text-primary"></i>+1 (555) 123-4567
+                </p>
+                <p class="text-light mb-0">
+                    <i class="fas fa-envelope me-2 text-primary"></i>support@shophub.com
+                </p>
+            </div>
+            
+            <!-- Column 2: Quick Links -->
+            <div class="col-md-4 mb-4">
+                <h5 class="mb-3">Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2">
+                        <a href="about.html" class="text-light text-decoration-none d-block">
+                            <i class="fas fa-angle-right me-2 text-primary"></i>About Us
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="contact.html" class="text-light text-decoration-none d-block">
+                            <i class="fas fa-angle-right me-2 text-primary"></i>Contact Us
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="products.html" class="text-light text-decoration-none d-block">
+                            <i class="fas fa-angle-right me-2 text-primary"></i>All Products
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="category.html" class="text-light text-decoration-none d-block">
+                            <i class="fas fa-angle-right me-2 text-primary"></i>Categories
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="cart.html" class="text-light text-decoration-none d-block">
+                            <i class="fas fa-angle-right me-2 text-primary"></i>Shopping Cart
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="index.html" class="text-light text-decoration-none d-block">
+                            <i class="fas fa-angle-right me-2 text-primary"></i>Home
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Column 3: Follow Us -->
+            <div class="col-md-4 mb-4">
+                <h5 class="mb-3">Follow Us</h5>
+                <p class="text-light">Stay connected with us on social media</p>
+                <div class="d-flex gap-3 mb-4">
+                    <a href="#" class="social-icon text-white" aria-label="Facebook">
+                        <i class="fab fa-facebook fa-2x"></i>
+                    </a>
+                    <a href="#" class="social-icon text-white" aria-label="Twitter">
+                        <i class="fab fa-twitter fa-2x"></i>
+                    </a>
+                    <a href="#" class="social-icon text-white" aria-label="Instagram">
+                        <i class="fab fa-instagram fa-2x"></i>
+                    </a>
+                    <a href="#" class="social-icon text-white" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin fa-2x"></i>
+                    </a>
+                </div>
+                
+                <h6 class="text-white mb-3">Newsletter</h6>
+                <form class="d-flex gap-2">
+                    <input type="email" class="form-control form-control-sm" placeholder="Your email" required>
+                    <button class="btn btn-primary btn-sm" type="submit">Subscribe</button>
+                </form>
+            </div>
+            
+        </div>
+        
+        <hr class="bg-secondary my-4" style="opacity: 0.3;">
+        <div class="row">
+            <div class="col-12 text-center">
+                <p class="text-light mb-0">&copy; 2025 ShopHub. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
